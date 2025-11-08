@@ -1,0 +1,24 @@
+{
+  "name": "mcp-taroshrao-toolkit",
+  "version": "1.0.1",
+  "description": "MCP server by Tarosh Rao for logging timestamped messages",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "mcp-taroshrao-toolkit": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "taroshrao",
+    "logger",
+    "model-context-protocol"
+  ],
+  "author": "Tarosh Rao",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
